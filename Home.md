@@ -1,5 +1,5 @@
 ###  编译
-推荐使用 Android Studio 3.0 以上版本, 打开工程路径， 直接编译即可。
+Git Clone VAExposed， 然后推荐使用 Android Studio 3.0 以上版本, 直接编译即可。
 
 
 ###  安装
