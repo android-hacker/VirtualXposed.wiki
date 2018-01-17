@@ -2,6 +2,8 @@
 
 ## 使用步骤
 
+首先，如果你已经安装过了VAExposed，**请先卸载（或者清除数据)，然后重新安装版本号 0.3.7以上的 VAExposed**。（这一步没做后面都是扯淡）
+
 ### 安装XposedInstaller
 
 - 第一步，在原始系统中安装XposedInstaller。
