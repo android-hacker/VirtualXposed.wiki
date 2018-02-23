@@ -8,4 +8,4 @@
 
 ```adb shell am broadcast -a io.va.exposed.CMD -e cmd update -e pkg <package-name>```
 
-注意：目前只能把安装在系统中的APP，通过此命令安装到VirtualXposed中。如果VirtualXposed中没有安装，那么执行的是安装操作；如果VirtualXposed已经安装，那么执行的是更新操作。如果系统中APP的版本与VirtualXposed中版本相同或者更低，那么不会更新。
+注意：目前只能把安装在系统中的APP，通过此命令安装到VirtualXposed中。如果VirtualXposed中没有安装，那么执行的是安装操作；如果VirtualXposed已经安装，那么执行的是更新操作。
