@@ -1,3 +1,8 @@
+## 什么是VAExposed，与VirtualXposed有什么关系？
+
+VAExposed 是VirtualXposed的前身。2018年正月初一 VAExposed 已经正式更名为 VirtualXposed。
+VAExposed的含义为 VA 代表VirtualApp，E代表 epic/exposed。从今以后，为避免误解，你可以称呼 VirtualXposed为 `VXP`, `VirtualXP`, `虚拟XP`等，请尽量避免使用VAE这个缩写，谢谢。
+
 ## 为什么无法创建快捷方式？
 
 1. 请主动给 VAExposed 添加快捷方式的使用权限。
