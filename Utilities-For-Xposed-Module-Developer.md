@@ -8,6 +8,8 @@
 
 ## 重启VirtualXposed
 
+这里的重启，并非指的「关闭VirtualXposed，然后重新打开」；而是 **关闭 VirtualXposed 内部运行的所有APP**，相当于重启VirtualXposed这个虚拟环境。
+
 ```adb shell am broadcast -a io.va.exposed.CMD -e cmd reboot```
 
 ## 安装/更新APP
