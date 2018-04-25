@@ -1,10 +1,13 @@
-###  编译
-使用 Git 克隆本仓库的 exposed 分支， 推荐使用 Android Studio 3.0 以上版本, 直接编译即可。
+###  如何编译
 
-如果提示 `exposed-core` 找不到依赖，请改这个依赖版本号为 *0.3.5* 
+1. 首先用 Git 克隆本仓库：
 
-###  安装
-开启设备的开发者模式调试权限后， 通常你可以使用 adb install 直接安装编译的 apk 到设备上。 如果你使用小米设备， 因为小米对使用 USB 安装有限制(比如需要你安装 SIM 卡并且注册小米帐号), 可以先 adb push 到 /sdcard， 然后在设备上手动安装。
+`https://github.com/android-hacker/VirtualXposed.git --recursive`
 
-###  使用
-安装到设备后, 打开桌面的 VirtualApp 就进入程序了. 
+注意，必须加上 **--recursive** 确保所有的submodule同时被clone。
+
+2. 使用 Android Studio 打开 VirtualXposed/VirtualApp 目录，这个目录才是项目的根目录。
+
+然后直接编译即可。
+
+注意：为确保VirtualXposed的健康发展，请不要拿这个项目编译之后进行二次分发。另外，你直接编译 VirtualXposed 依赖的核心Hook库 epic 并非最新的，仅供学习，无法投入线上使用；所以也不要想着自己编译拿去商用了。
