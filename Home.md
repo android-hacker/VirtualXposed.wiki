@@ -4,7 +4,7 @@
 
 首先用 Git 克隆本仓库：
 
-> https://github.com/android-hacker/VirtualXposed.git --recursive
+> git clone https://github.com/android-hacker/VirtualXposed.git --recursive
 
 注意，必须加上 **--recursive** 确保所有的submodule同时被clone。
 
