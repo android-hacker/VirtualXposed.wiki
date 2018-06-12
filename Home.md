@@ -9,3 +9,4 @@
 
 - [Recommended Xposed modules](https://github.com/android-hacker/VirtualXposed/wiki/Recommend-Xposed-Module)
 - [Google Service support](https://github.com/android-hacker/VirtualXposed/wiki/Google-service-support)
+- [Usage For Flyme OS/魅族系统使用说明](https://github.com/android-hacker/VirtualXposed/wiki/%E9%AD%85%E6%97%8F%E7%B3%BB%E7%BB%9F%E7%9A%84%E9%97%AE%E9%A2%98)
