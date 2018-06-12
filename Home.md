@@ -8,3 +8,4 @@
 # For users:
 
 - [Recommended Xposed modules](https://github.com/android-hacker/VirtualXposed/wiki/Recommend-Xposed-Module)
+- [Google Service support](https://github.com/android-hacker/VirtualXposed/wiki/Google-service-support)
