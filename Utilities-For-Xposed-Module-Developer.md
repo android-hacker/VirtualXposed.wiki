@@ -23,3 +23,35 @@
 ```adb shell am broadcast -a io.va.exposed.CMD -e cmd launch -e pkg <package-name>```
 
 效果等同于在VirtualXposed里面点图标进入对应的APP。
+
+## gradle 脚本
+
+```gradle
+afterEvaluate {
+    installDebug.doLast {
+        updateVirtualXposedAPP.execute()
+        rebootVirtualXposedAPP.execute()
+        launchVirtualXposedAPP.execute()
+    }
+}
+
+task updateVirtualXposedAPP(type: Exec) {
+    def pkg = android.defaultConfig.applicationId
+    commandLine android.adbExecutable, 'shell', 'am', 'broadcast', '-a', 'io.va.exposed.CMD', '-e', 'cmd', 'update', '-e', 'pkg', pkg
+}
+
+task rebootVirtualXposedAPP(type: Exec) {
+    commandLine android.adbExecutable, 'shell', 'am', 'broadcast', '-a', 'io.va.exposed.CMD', '-e', 'cmd', 'reboot'
+}
+
+task launchVirtualXposedAPP(type: Exec) {
+    def pkg = "The package you hooked" // for example: com.tencent.mm
+    commandLine android.adbExecutable, 'shell', 'am', 'broadcast', '-a', 'io.va.exposed.CMD', '-e', 'cmd', 'launch', '-e', 'pkg', pkg
+}
+```
+
+这样，直接执行 gradle clean installDebug 就能把Xposed模块装到VirtualXposed，并且直接打开对应的需要调试的APP。
+
+如果你使用Android Studio，可以针对Edit Configuration 做如下配置，这样直接点击AS的运行按钮就能实现上述效果：
+
+![AS](http://7xp3xc.com1.z0.glb.clouddn.com/201605/1529227331758.png)
