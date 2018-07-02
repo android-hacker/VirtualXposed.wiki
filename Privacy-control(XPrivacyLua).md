@@ -1,4 +1,4 @@
-You can control the permission of apps in VitualXposed by **XPrivacyLua**.
+You can control the privacy/permission of apps in VitualXposed by **XPrivacyLua**.
 
 > Really simple to use privacy manager for Android 6.0 Marshmallow and later (successor of XPrivacy).
 > 
