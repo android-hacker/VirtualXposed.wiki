@@ -1,1 +1,0 @@
-https://github.com/android-hacker/VirtualXposed.wiki.git
