@@ -32,4 +32,6 @@ If you suspect that a restriction is causing a crash because there is a bug in t
 
 > Access to the internet and to the device storage can only be prevented by revoking Linux permission from an app, which will often result in the app crashing. Therefore this will not be added.
 
-For more information, you can refer the [FAQ of XPrivacyLua](https://github.com/M66B/XPrivacyLua/blob/master/FAQ.md); If you encounter any problem in VirtualXposed, please contact me first, maybe it is bug of VirtualXposed, if it is bug of XPrivacyLua, I will contact the author instead. 
+For more information, you can refer the [FAQ of XPrivacyLua](https://github.com/M66B/XPrivacyLua/blob/master/FAQ.md).
+
+If you encounter any problem in VirtualXposed, please contact me first, maybe it is bug of VirtualXposed, if it is bug of XPrivacyLua, I will contact the author instead. 
