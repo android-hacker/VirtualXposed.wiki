@@ -6,6 +6,7 @@ Although VirtualXposed can run Xposed modules, there are some differences betwee
 4. IXposedHookZygoteInit hooks into app process, not zygote.
 5. The field : isFirstApplication in XC_LoadPackage is always true. 
 6. Do not support Resources hooks.
+7. When you need to call original method, please always use `XposedBridge.invokeOriginalMethod()`
 
 How to know if app/modules run in VirtualXposed ?
 
