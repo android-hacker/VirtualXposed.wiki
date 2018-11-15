@@ -4,7 +4,7 @@
 
 Use `git` to clone this project to local：
 
-> git clone https://github.com/android-hacker/VirtualXposed.git -b exposed --recursive
+> git clone https://github.com/android-hacker/VirtualXposed.git -b vxp --recursive
 
 Attention: add **--recursive** to clone all submodules.
 
