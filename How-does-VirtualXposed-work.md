@@ -12,7 +12,7 @@ Launcher3 and VirtualApp are project dependencies in VirtualXposed, exposed and 
 ## How VirtualApp works?
 
 First, you can read my blog and follow my tutorial:
-My Blog: http://weishu.me/2016/01/28/understa...work-overview/
+My Blog: http://weishu.me/2016/01/28/understand-plugin-framework-overview
 My Tutorial: https://github.com/tiann/understand-plugin-framework
 
 These articles tell you how Android Framework works and how Plugin-Framework hooks into system to establish a virtual environment.
@@ -23,29 +23,36 @@ But sorry, it is fully Chinese, lots of Chinese say it is the best way to unders
 
 Then, you can read the VirtyalAppDoc: https://github.com/prife/VirtualAppDoc.
 
-In VirtualXposed, source code of VirtualApp lies in https://github.com/android-hacker/Vi...VirtualApp/lib
+In VirtualXposed, source code of VirtualApp lies in https://github.com/android-hacker/VirtualXposed/tree/vxp/VirtualApp/lib
 
 The structure of VirtualApp:
 
 ### JNI:
 
-https://github.com/android-hacker/Vi...jni/Foundation and https://github.com/android-hacker/Vi...c/main/jni/Jni :mainly for IO redirect to make app inside VirtualApp access the corret file system, and also, it do some native hooks for special API(for example, Camera must be hook in native, disable JIT, etc..)
-https://github.com/android-hacker/Vi...in/jni/HookZz: This is an inline hook library, it is fully open source, this is the project: https://github.com/jmpews/HookZz
-https://github.com/android-hacker/Vi...jni/Substrate: Another inline hook library, it seems to be closed source, but i don't know how the author of VirtualApp get the source code...
-https://github.com/android-hacker/Vi...c/main/jni/fb: the JNI framework of facebook.
+[https://github.com/android-hacker/Vi...jni/Foundation](https://github.com/android-hacker/VirtualXposed/tree/vxp/VirtualApp/lib/src/main/jni/Foundation) and [https://github.com/android-hacker/Vi...c/main/jni/Jni](https://github.com/android-hacker/VirtualXposed/tree/vxp/VirtualApp/lib/src/main/jni/Jni) :mainly for IO redirect to make app inside VirtualApp access the corret file system, and also, it do some native hooks for special API(for example, Camera must be hook in native, disable JIT, etc..)
+
+[https://github.com/android-hacker/Vi...in/jni/HookZz](https://github.com/android-hacker/VirtualApp/lib/src/main/jni/HookZz): (removed) This is an inline hook library, it is fully open source, this is the project: https://github.com/jmpews/HookZz
+
+[https://github.com/android-hacker/Vi...jni/Substrate](https://github.com/android-hacker/VirtualXposed/tree/vxp/VirtualApp/lib/src/main/jni/Substrate): Another inline hook library, it seems to be closed source, but i don't know how the author of VirtualApp get the source code...
+
+[https://github.com/android-hacker/Vi...c/main/jni/fb](https://github.com/android-hacker/VirtualXposed/tree/vxp/VirtualApp/lib/src/main/jni/fb): the JNI framework of facebook.
 
 ### Java:
 
-https://github.com/android-hacker/Vi...n/java/mirror: the reflection framework of VirtualApp, it is used for use reflection conveniently, it is really elegant.
-https://github.com/android-hacker/Vi.../java/android: some hidden API of Android Framework, copy it here for compile.
-https://github.com/android-hacker/Vi...irtual/server: the server process of VirtualApp, for example, Android Framework has ActivityManagerService, PackageManagerService, in VirtualApp, there are VActivityManagerService, the procedure of a process to communicate with Android Framework is: Client process -> VitualApp's server process(Virtual System servier) -> Android Framework's system service.
-https://github.com/android-hacker/Vi...irtual/client: mainly for hooks in client process(App run inside VirtualApp are all client process); There are four type of process in VirtualApp: 1. Virtual Server process(with hook of AMS & PMS) 2. Virtual client process(with hook of All Android System Service) 3. UI process(a normal process) 4. other process(such as native process)
-https://github.com/android-hacker/Vi...dy/virtual/os: the multi-user system of VirtualApp and the some envionment variants, such as directory structure.
-https://github.com/android-hacker/Vi...irtual/remote: Parcel data stucture for IPC between Virtual client process and virtual server process.
+[https://github.com/android-hacker/Vi...n/java/mirror](https://github.com/android-hacker/VirtualXposed/tree/vxp/VirtualApp/lib/src/main/java/mirror): the reflection framework of VirtualApp, it is used for use reflection conveniently, it is really elegant.
+
+[https://github.com/android-hacker/Vi.../java/android](https://github.com/android-hacker/VirtualXposed/tree/vxp/VirtualApp/lib/src/main/java/android): some hidden API of Android Framework, copy it here for compile.
+
+[https://github.com/android-hacker/Vi...irtual/server](https://github.com/android-hacker/VirtualXposed/tree/vxp/VirtualApp/lib/src/main/java/com/lody/virtual/server): the server process of VirtualApp, for example, Android Framework has ActivityManagerService, PackageManagerService, in VirtualApp, there are VActivityManagerService, the procedure of a process to communicate with Android Framework is: Client process -> VitualApp's server process(Virtual System servier) -> Android Framework's system service.
+
+[https://github.com/android-hacker/Vi...irtual/client](https://github.com/android-hacker/VirtualXposed/tree/vxp/VirtualApp/lib/src/main/java/com/lody/virtual/client): mainly for hooks in client process(App run inside VirtualApp are all client process); There are four type of process in VirtualApp: 1. Virtual Server process(with hook of AMS & PMS) 2. Virtual client process(with hook of All Android System Service) 3. UI process(a normal process) 4. other process(such as native process)
+
+[https://github.com/android-hacker/Vi...dy/virtual/os](https://github.com/android-hacker/VirtualXposed/tree/vxp/VirtualApp/lib/src/main/java/com/lody/virtual/os): the multi-user system of VirtualApp and the some envionment variants, such as directory structure.
+
+[https://github.com/android-hacker/Vi...irtual/remote](https://github.com/android-hacker/VirtualXposed/tree/vxp/VirtualApp/lib/src/main/java/com/lody/virtual/remote): Parcel data stucture for IPC between Virtual client process and virtual server process.
 
 If you want to read source code of VirtualApp, this class is the best entry:
-
-https://github.com/android-hacker/Vi...rtualCore.java.
+[https://github.com/android-hacker/Vi...rtualCore.java](https://github.com/android-hacker/VirtualXposed/blob/vxp/VirtualApp/lib/src/main/java/com/lody/virtual/client/core/VirtualCore.java).
 
 ## How Epic works?
 
